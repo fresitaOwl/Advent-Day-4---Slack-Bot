@@ -7,3 +7,6 @@ I kinda forgot to do commits but fortunately I used laapse so there's proof that
 A friedn already checked this so it supposedly works.
 
 https://hackclub.enterprise.slack.com/archives/C0CTLR2RXRD 
+
+1. Caw : Gives you a gift with words.
+2. /spell : Helps you summon some friends.
